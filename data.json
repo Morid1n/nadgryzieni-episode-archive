@@ -13247,12 +13247,60 @@
         "paired_record_key": "rk_49c7c7996b17c915c97e5475",
         "paired_episode": "617"
       }
+    },
+    {
+      "record_key": "rk_6ff9f240d02f2a33d4754698",
+      "episode": "618",
+      "title": "618: Ranking iPhone’ów",
+      "date": "2026-11-27",
+      "duration": "1:35:05",
+      "minutes": 95.08,
+      "category": "main",
+      "year": 2026,
+      "url": "https://retrorocketnetwork.pl/618-ranking-iphoneow",
+      "hosts": [
+        "Michał Śliwiński",
+        "Thomas Voland",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
+      "hosts_source": "rrn",
+      "hosts_source_url": "https://retrorocketnetwork.pl/618-ranking-iphoneow",
+      "hosts_provenance": {
+        "kind": "direct_source",
+        "source_url": "https://retrorocketnetwork.pl/618-ranking-iphoneow"
+      }
+    },
+    {
+      "record_key": "rk_56ab55b98e0d8cfb55841ace",
+      "episode": "618.5",
+      "title": "618: (Afterparty) To nie groziło tylko spaleniem sprzętu czy ładowarki, tylko całego mieszkania",
+      "date": "2026-11-27",
+      "duration": "0:32:45",
+      "minutes": 32.75,
+      "category": "afterparty",
+      "year": 2026,
+      "url": "https://www.patreon.com/iMagazinePL/posts/618-afterparty-174915015",
+      "hosts": [
+        "Michał Śliwiński",
+        "Thomas Voland",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
+      "hosts_source": "paired_rrn",
+      "hosts_source_url": "https://retrorocketnetwork.pl/618-ranking-iphoneow",
+      "hosts_provenance": {
+        "kind": "paired_rrn",
+        "rule": "afterparty_same_hosts_from_main",
+        "paired_record_key": "rk_6ff9f240d02f2a33d4754698",
+        "paired_episode": "618"
+      }
     }
   ],
   "stats": {
-    "total_episodes": 605,
-    "total_listening_hours": 1039.7,
-    "average_duration": 103.1,
+    "total_episodes": 607,
+    "total_listening_hours": 1041.9,
+    "average_duration": 103.0,
     "min_duration": 0.18,
     "max_duration": 288.65
   },
@@ -13306,5 +13354,5 @@
       "color": "#7bdcb5"
     }
   },
-  "average_duration": 103.1
+  "average_duration": 103.0
 }
