@@ -5994,6 +5994,21 @@
         "dataset_fingerprint": "847a28a4246bdae40047ade3347b14feb093b0d569358f7a990ad43c960e9ed8"
       }
     },
+    "rk_811a168e859ae3c00471f844": {
+      "record_key": "rk_811a168e859ae3c00471f844",
+      "hosts": [
+        "Michał Śliwiński",
+        "Thomas Voland",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
+      "hosts_source": "rrn",
+      "hosts_source_url": "https://retrorocketnetwork.pl/619-automatyzacje-w-home-assistant-i-smart-home",
+      "provenance": {
+        "kind": "direct_source",
+        "source_url": "https://retrorocketnetwork.pl/619-automatyzacje-w-home-assistant-i-smart-home"
+      }
+    },
     "rk_82243a2fcab7332209886523": {
       "record_key": "rk_82243a2fcab7332209886523",
       "hosts": [

@@ -13295,11 +13295,34 @@
         "paired_record_key": "rk_6ff9f240d02f2a33d4754698",
         "paired_episode": "618"
       }
+    },
+    {
+      "record_key": "rk_811a168e859ae3c00471f844",
+      "episode": "619",
+      "title": "619: Automatyzacje w Home Assistant i smart home",
+      "date": "2026-12-04",
+      "duration": "1:32:49",
+      "minutes": 92.82,
+      "category": "main",
+      "year": 2026,
+      "url": "https://retrorocketnetwork.pl/619-automatyzacje-w-home-assistant-i-smart-home",
+      "hosts": [
+        "Michał Śliwiński",
+        "Thomas Voland",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
+      "hosts_source": "rrn",
+      "hosts_source_url": "https://retrorocketnetwork.pl/619-automatyzacje-w-home-assistant-i-smart-home",
+      "hosts_provenance": {
+        "kind": "direct_source",
+        "source_url": "https://retrorocketnetwork.pl/619-automatyzacje-w-home-assistant-i-smart-home"
+      }
     }
   ],
   "stats": {
-    "total_episodes": 607,
-    "total_listening_hours": 1041.9,
+    "total_episodes": 608,
+    "total_listening_hours": 1043.4,
     "average_duration": 103.0,
     "min_duration": 0.18,
     "max_duration": 288.65

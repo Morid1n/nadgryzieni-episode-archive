@@ -1,7 +1,7 @@
 # Nadgryzieni — Statistics
 
 > Generated from the episode archive: `Nadgryzieni Episode Archive.md`
-> Last updated: 2026-11-27
+> Last updated: 2026-12-04
 
 ---
 
@@ -9,9 +9,9 @@
 
 | Metric | Value |
 |---|---|
-| **Total episodes** | 607 |
-| **Date range** | 2010-01-28 — 2026-11-27 |
-| **Episodes with duration** | 607 |
+| **Total episodes** | 608 |
+| **Date range** | 2010-01-28 — 2026-12-04 |
+| **Episodes with duration** | 608 |
 | **Episodes without duration** | 0 |
 
 ---
@@ -20,9 +20,9 @@
 
 | Metric | Value |
 |---|---|
-| **Total listening time** | 1041h 52m (1041.9 hours) |
+| **Total listening time** | 1043h 25m (1043.4 hours) |
 | **Average duration** | 103.0 min (1.7h) |
-| **Median duration** | 97.5 min (1.6h) |
+| **Median duration** | 97.4 min (1.6h) |
 | **Longest episode** | 288.6 min |
 | **Shortest episode** | 0.2 min |
 | **Episodes over 2 hours** | 215 |
@@ -50,7 +50,7 @@
 | 2023 | 56 | 144.4 min |
 | 2024 | 58 | 133.3 min |
 | 2025 | 57 | 128.3 min |
-| 2026 | 75 | 121.1 min |
+| 2026 | 76 | 120.8 min |
 
 ---
 
@@ -60,8 +60,8 @@
 |---|---|---|
 | Under 30 min | 45 | 7.4% |
 | 30 min – 1 hour | 93 | 15.3% |
-| 1 hour – 2 hours | 254 | 41.8% |
-| 2 hours – 3 hours | 162 | 26.7% |
+| 1 hour – 2 hours | 255 | 41.9% |
+| 2 hours – 3 hours | 162 | 26.6% |
 | 3 hours – 4 hours | 50 | 8.2% |
 | Over 4 hours | 3 | 0.5% |
 
@@ -71,7 +71,7 @@
 
 | Year | Count |
 |---|---|
-| 2026 | 75 |
+| 2026 | 76 |
 | 2025 | 57 |
 | 2024 | 58 |
 | 2023 | 56 |
@@ -106,7 +106,7 @@
 | September | 52 | 8.6% |
 | October | 50 | 8.2% |
 | November | 48 | 7.9% |
-| December | 61 | 10.0% |
+| December | 62 | 10.2% |
 
 ---
 
@@ -115,10 +115,10 @@
 | Day | Count | % |
 |---|---|---|
 | Monday | 57 | 9.4% |
-| Tuesday | 41 | 6.8% |
+| Tuesday | 41 | 6.7% |
 | Wednesday | 53 | 8.7% |
-| Thursday | 92 | 15.2% |
-| Friday | 321 | 52.9% |
+| Thursday | 92 | 15.1% |
+| Friday | 322 | 53.0% |
 | Saturday | 25 | 4.1% |
 | Sunday | 18 | 3.0% |
 
@@ -128,7 +128,7 @@
 
 | Category | Count |
 |---|---|
-| Main episodes | 536 |
+| Main episodes | 537 |
 | (Afterparty) | 26 |
 | (Live) | 11 |
 | (Po Godzinach) | 10 |
@@ -188,12 +188,12 @@
 
 ## Summary
 
-- **Total episodes:** 607
-- **Total listening time:** 1041h 52m
+- **Total episodes:** 608
+- **Total listening time:** 1043h 25m
 - **Average duration:** 103.0 min
-- **Median duration:** 97.5 min
-- **Date range:** 2010-01-28 — 2026-11-27
+- **Median duration:** 97.4 min
+- **Date range:** 2010-01-28 — 2026-12-04
 
 ---
 
-*Last updated: 2026-11-27*
+*Last updated: 2026-12-04*
