@@ -4223,6 +4223,23 @@
         "dataset_fingerprint": "847a28a4246bdae40047ade3347b14feb093b0d569358f7a990ad43c960e9ed8"
       }
     },
+    "rk_59ab88b5c89b3e24de7b3b4c": {
+      "record_key": "rk_59ab88b5c89b3e24de7b3b4c",
+      "hosts": [
+        "Michał Śliwiński",
+        "Thomas Voland",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
+      "hosts_source": "paired_rrn",
+      "hosts_source_url": "https://retrorocketnetwork.pl/620-nawet-wojtek-kupil-konsole-zeby-grac-w-gta-6",
+      "provenance": {
+        "kind": "paired_rrn",
+        "rule": "afterparty_same_hosts_from_main",
+        "paired_record_key": "rk_e832ad707dbe9d9e6f21fdb1",
+        "paired_episode": "620"
+      }
+    },
     "rk_5accaea329d61df6cfc0c7ee": {
       "record_key": "rk_5accaea329d61df6cfc0c7ee",
       "hosts": [
@@ -5650,6 +5667,23 @@
       "audit": {
         "parser_version": "nadgryzieni-hosts/2.2",
         "dataset_fingerprint": "847a28a4246bdae40047ade3347b14feb093b0d569358f7a990ad43c960e9ed8"
+      }
+    },
+    "rk_7a5c8b1cf687439011616ae0": {
+      "record_key": "rk_7a5c8b1cf687439011616ae0",
+      "hosts": [
+        "Michał Śliwiński",
+        "Thomas Voland",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
+      "hosts_source": "paired_rrn",
+      "hosts_source_url": "https://retrorocketnetwork.pl/619-automatyzacje-w-home-assistant-i-smart-home",
+      "provenance": {
+        "kind": "paired_rrn",
+        "rule": "afterparty_same_hosts_from_main",
+        "paired_record_key": "rk_811a168e859ae3c00471f844",
+        "paired_episode": "619"
       }
     },
     "rk_7ad51db3a3045769dffe0569": {
@@ -9914,6 +9948,21 @@
       "audit": {
         "parser_version": "nadgryzieni-hosts/2.2",
         "dataset_fingerprint": "847a28a4246bdae40047ade3347b14feb093b0d569358f7a990ad43c960e9ed8"
+      }
+    },
+    "rk_e832ad707dbe9d9e6f21fdb1": {
+      "record_key": "rk_e832ad707dbe9d9e6f21fdb1",
+      "hosts": [
+        "Michał Śliwiński",
+        "Thomas Voland",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
+      "hosts_source": "rrn",
+      "hosts_source_url": "https://retrorocketnetwork.pl/620-nawet-wojtek-kupil-konsole-zeby-grac-w-gta-6",
+      "provenance": {
+        "kind": "direct_source",
+        "source_url": "https://retrorocketnetwork.pl/620-nawet-wojtek-kupil-konsole-zeby-grac-w-gta-6"
       }
     },
     "rk_e84ca8b525ee658a06068fe6": {

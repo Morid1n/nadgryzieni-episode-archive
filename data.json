@@ -13318,11 +13318,84 @@
         "kind": "direct_source",
         "source_url": "https://retrorocketnetwork.pl/619-automatyzacje-w-home-assistant-i-smart-home"
       }
+    },
+    {
+      "record_key": "rk_7a5c8b1cf687439011616ae0",
+      "episode": "619.5",
+      "title": "619: (Afterparty) To są te drogie kółka",
+      "date": "2026-12-04",
+      "duration": "0:45:56",
+      "minutes": 45.93,
+      "category": "afterparty",
+      "year": 2026,
+      "url": "https://www.patreon.com/iMagazinePL/posts/619-afterparty-174915753",
+      "hosts": [
+        "Michał Śliwiński",
+        "Thomas Voland",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
+      "hosts_source": "paired_rrn",
+      "hosts_source_url": "https://retrorocketnetwork.pl/619-automatyzacje-w-home-assistant-i-smart-home",
+      "hosts_provenance": {
+        "kind": "paired_rrn",
+        "rule": "afterparty_same_hosts_from_main",
+        "paired_record_key": "rk_811a168e859ae3c00471f844",
+        "paired_episode": "619"
+      }
+    },
+    {
+      "record_key": "rk_e832ad707dbe9d9e6f21fdb1",
+      "episode": "620",
+      "title": "620: Nawet Wojtek kupił konsolę, żeby grać w GTA 6",
+      "date": "2026-12-11",
+      "duration": "3:37:18",
+      "minutes": 217.3,
+      "category": "main",
+      "year": 2026,
+      "url": "https://retrorocketnetwork.pl/620-nawet-wojtek-kupil-konsole-zeby-grac-w-gta-6",
+      "hosts": [
+        "Michał Śliwiński",
+        "Thomas Voland",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
+      "hosts_source": "rrn",
+      "hosts_source_url": "https://retrorocketnetwork.pl/620-nawet-wojtek-kupil-konsole-zeby-grac-w-gta-6",
+      "hosts_provenance": {
+        "kind": "direct_source",
+        "source_url": "https://retrorocketnetwork.pl/620-nawet-wojtek-kupil-konsole-zeby-grac-w-gta-6"
+      }
+    },
+    {
+      "record_key": "rk_59ab88b5c89b3e24de7b3b4c",
+      "episode": "620.5",
+      "title": "620: (Afterparty) Czy mam zrobić rebranding Nadgryzionych?",
+      "date": "2026-12-11",
+      "duration": "0:52:57",
+      "minutes": 52.95,
+      "category": "afterparty",
+      "year": 2026,
+      "url": "https://www.patreon.com/iMagazinePL/posts/620-afterparty-177938414",
+      "hosts": [
+        "Michał Śliwiński",
+        "Thomas Voland",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
+      "hosts_source": "paired_rrn",
+      "hosts_source_url": "https://retrorocketnetwork.pl/620-nawet-wojtek-kupil-konsole-zeby-grac-w-gta-6",
+      "hosts_provenance": {
+        "kind": "paired_rrn",
+        "rule": "afterparty_same_hosts_from_main",
+        "paired_record_key": "rk_e832ad707dbe9d9e6f21fdb1",
+        "paired_episode": "620"
+      }
     }
   ],
   "stats": {
-    "total_episodes": 608,
-    "total_listening_hours": 1043.4,
+    "total_episodes": 611,
+    "total_listening_hours": 1048.7,
     "average_duration": 103.0,
     "min_duration": 0.18,
     "max_duration": 288.65

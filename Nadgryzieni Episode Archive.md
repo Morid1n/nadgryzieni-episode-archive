@@ -608,3 +608,6 @@
 | 606 | 618   | 618: Ranking iPhone’ów                                                                                       | 2026-11-27   | 1:35:05  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |
 | 607 | 618.5 | 618: (Afterparty) To nie groziło tylko spaleniem sprzętu czy ładowarki, tylko całego mieszkania              | 2026-11-27   | 0:32:45  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |
 | 608 | 619   | 619: Automatyzacje w Home Assistant i smart home                                                             | 2026-12-04   | 1:32:49  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |
+| 609 | 619.5 | 619: (Afterparty) To są te drogie kółka                                                                      | 2026-12-04   | 0:45:56  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |
+| 610 | 620   | 620: Nawet Wojtek kupił konsolę, żeby grać w GTA 6                                                           | 2026-12-11   | 3:37:18  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |
+| 611 | 620.5 | 620: (Afterparty) Czy mam zrobić rebranding Nadgryzionych?                                                   | 2026-12-11   | 0:52:57  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |
