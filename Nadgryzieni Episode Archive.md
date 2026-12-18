@@ -611,3 +611,5 @@
 | 609 | 619.5 | 619: (Afterparty) To są te drogie kółka                                                                      | 2026-12-04   | 0:45:56  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |
 | 610 | 620   | 620: Nawet Wojtek kupił konsolę, żeby grać w GTA 6                                                           | 2026-12-11   | 3:37:18  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |
 | 611 | 620.5 | 620: (Afterparty) Czy mam zrobić rebranding Nadgryzionych?                                                   | 2026-12-11   | 0:52:57  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |
+| 612 | 621   | 621: GTA VI i PlayStation Portal – telewizor oddam, pada nie                                                 | 2026-12-18   | 2:58:48  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |
+| 613 | 621.5 | 621: (Afterparty) Gdyby kropek było więcej                                                                   | 2026-12-18   | 1:00:38  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |

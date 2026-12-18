@@ -7482,6 +7482,21 @@
         "dataset_fingerprint": "847a28a4246bdae40047ade3347b14feb093b0d569358f7a990ad43c960e9ed8"
       }
     },
+    "rk_a8284933aa3834c8ea249fe3": {
+      "record_key": "rk_a8284933aa3834c8ea249fe3",
+      "hosts": [
+        "Michał Śliwiński",
+        "Thomas Voland",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
+      "hosts_source": "rrn",
+      "hosts_source_url": "https://retrorocketnetwork.pl/621-gta-vi-i-playstation-portal-telewizor-oddam-pada-nie",
+      "provenance": {
+        "kind": "direct_source",
+        "source_url": "https://retrorocketnetwork.pl/621-gta-vi-i-playstation-portal-telewizor-oddam-pada-nie"
+      }
+    },
     "rk_a84cba67373f72d5a0b69754": {
       "record_key": "rk_a84cba67373f72d5a0b69754",
       "hosts": [],
@@ -9729,6 +9744,23 @@
       "audit": {
         "parser_version": "nadgryzieni-hosts/2.2",
         "dataset_fingerprint": "847a28a4246bdae40047ade3347b14feb093b0d569358f7a990ad43c960e9ed8"
+      }
+    },
+    "rk_e01211c2d3c014219c34688f": {
+      "record_key": "rk_e01211c2d3c014219c34688f",
+      "hosts": [
+        "Michał Śliwiński",
+        "Thomas Voland",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
+      "hosts_source": "paired_rrn",
+      "hosts_source_url": "https://retrorocketnetwork.pl/621-gta-vi-i-playstation-portal-telewizor-oddam-pada-nie",
+      "provenance": {
+        "kind": "paired_rrn",
+        "rule": "afterparty_same_hosts_from_main",
+        "paired_record_key": "rk_a8284933aa3834c8ea249fe3",
+        "paired_episode": "621"
       }
     },
     "rk_e03bb4d04af324ce4fd0779a": {

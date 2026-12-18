@@ -13391,11 +13391,59 @@
         "paired_record_key": "rk_e832ad707dbe9d9e6f21fdb1",
         "paired_episode": "620"
       }
+    },
+    {
+      "record_key": "rk_a8284933aa3834c8ea249fe3",
+      "episode": "621",
+      "title": "621: GTA VI i PlayStation Portal – telewizor oddam, pada nie",
+      "date": "2026-12-18",
+      "duration": "2:58:48",
+      "minutes": 178.8,
+      "category": "main",
+      "year": 2026,
+      "url": "https://retrorocketnetwork.pl/621-gta-vi-i-playstation-portal-telewizor-oddam-pada-nie",
+      "hosts": [
+        "Michał Śliwiński",
+        "Thomas Voland",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
+      "hosts_source": "rrn",
+      "hosts_source_url": "https://retrorocketnetwork.pl/621-gta-vi-i-playstation-portal-telewizor-oddam-pada-nie",
+      "hosts_provenance": {
+        "kind": "direct_source",
+        "source_url": "https://retrorocketnetwork.pl/621-gta-vi-i-playstation-portal-telewizor-oddam-pada-nie"
+      }
+    },
+    {
+      "record_key": "rk_e01211c2d3c014219c34688f",
+      "episode": "621.5",
+      "title": "621: (Afterparty) Gdyby kropek było więcej",
+      "date": "2026-12-18",
+      "duration": "1:00:38",
+      "minutes": 60.63,
+      "category": "afterparty",
+      "year": 2026,
+      "url": "https://www.patreon.com/iMagazinePL/posts/621-afterparty-178639616",
+      "hosts": [
+        "Michał Śliwiński",
+        "Thomas Voland",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
+      "hosts_source": "paired_rrn",
+      "hosts_source_url": "https://retrorocketnetwork.pl/621-gta-vi-i-playstation-portal-telewizor-oddam-pada-nie",
+      "hosts_provenance": {
+        "kind": "paired_rrn",
+        "rule": "afterparty_same_hosts_from_main",
+        "paired_record_key": "rk_a8284933aa3834c8ea249fe3",
+        "paired_episode": "621"
+      }
     }
   ],
   "stats": {
-    "total_episodes": 611,
-    "total_listening_hours": 1048.7,
+    "total_episodes": 613,
+    "total_listening_hours": 1052.7,
     "average_duration": 103.0,
     "min_duration": 0.18,
     "max_duration": 288.65
