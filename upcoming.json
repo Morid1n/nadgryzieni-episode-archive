@@ -1,6 +1,13 @@
 {
   "schema_version": 2,
-  "updated_at_utc": "2026-12-23T08:30:27Z",
+  "updated_at_utc": "2026-12-23T12:30:27Z",
   "source_url": "https://www.youtube.com/@imagazinepl/streams",
-  "events": []
+  "events": [
+    {
+      "video_id": "QqQ7JGyMdxQ",
+      "title": "623: Rozmowy (nie tylko) o tech | NGZ (Nadgryzieni)",
+      "scheduled_start_utc": "2026-12-30T08:00:00Z",
+      "url": "https://www.youtube.com/watch?v=QqQ7JGyMdxQ"
+    }
+  ]
 }
