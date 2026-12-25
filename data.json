@@ -13462,12 +13462,37 @@
         "kind": "direct_source",
         "source_url": "https://retrorocketnetwork.pl/622-slub-agentow-ai-i-ich-corka"
       }
+    },
+    {
+      "record_key": "rk_e69fc5646ab4090a17a111ba",
+      "episode": "622.5",
+      "title": "622: (Afterparty) Spałem jak koza",
+      "date": "2026-12-23",
+      "duration": "0:17:47",
+      "minutes": 17.78,
+      "category": "afterparty",
+      "year": 2026,
+      "url": "https://www.patreon.com/iMagazinePL/posts/622-afterparty-179139236",
+      "hosts": [
+        "Michał Śliwiński",
+        "Thomas Voland",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
+      "hosts_source": "paired_rrn",
+      "hosts_source_url": "https://retrorocketnetwork.pl/622-slub-agentow-ai-i-ich-corka",
+      "hosts_provenance": {
+        "kind": "paired_rrn",
+        "rule": "afterparty_same_hosts_from_main",
+        "paired_record_key": "rk_61f1c7276834d0ba46e9cc07",
+        "paired_episode": "622"
+      }
     }
   ],
   "stats": {
-    "total_episodes": 614,
-    "total_listening_hours": 1054.9,
-    "average_duration": 103.1,
+    "total_episodes": 615,
+    "total_listening_hours": 1055.2,
+    "average_duration": 102.9,
     "min_duration": 0.18,
     "max_duration": 288.65
   },
@@ -13521,5 +13546,5 @@
       "color": "#7bdcb5"
     }
   },
-  "average_duration": 103.1
+  "average_duration": 102.9
 }

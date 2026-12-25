@@ -9,9 +9,9 @@
 
 | Metric | Value |
 |---|---|
-| **Total episodes** | 614 |
+| **Total episodes** | 615 |
 | **Date range** | 2010-01-28 — 2026-12-23 |
-| **Episodes with duration** | 614 |
+| **Episodes with duration** | 615 |
 | **Episodes without duration** | 0 |
 
 ---
@@ -20,13 +20,13 @@
 
 | Metric | Value |
 |---|---|
-| **Total listening time** | 1054h 51m (1054.8 hours) |
-| **Average duration** | 103.1 min (1.7h) |
-| **Median duration** | 97.4 min (1.6h) |
+| **Total listening time** | 1055h 9m (1055.2 hours) |
+| **Average duration** | 102.9 min (1.7h) |
+| **Median duration** | 97.2 min (1.6h) |
 | **Longest episode** | 288.6 min |
 | **Shortest episode** | 0.2 min |
 | **Episodes over 2 hours** | 218 |
-| **Episodes under 30 minutes** | 45 |
+| **Episodes under 30 minutes** | 46 |
 
 ---
 
@@ -50,7 +50,7 @@
 | 2023 | 56 | 144.4 min |
 | 2024 | 58 | 133.3 min |
 | 2025 | 57 | 128.3 min |
-| 2026 | 82 | 120.3 min |
+| 2026 | 83 | 119.0 min |
 
 ---
 
@@ -58,9 +58,9 @@
 
 | Bracket | Count | % |
 |---|---|---|
-| Under 30 min | 45 | 7.3% |
-| 30 min – 1 hour | 95 | 15.5% |
-| 1 hour – 2 hours | 256 | 41.7% |
+| Under 30 min | 46 | 7.5% |
+| 30 min – 1 hour | 95 | 15.4% |
+| 1 hour – 2 hours | 256 | 41.6% |
 | 2 hours – 3 hours | 164 | 26.7% |
 | 3 hours – 4 hours | 51 | 8.3% |
 | Over 4 hours | 3 | 0.5% |
@@ -71,7 +71,7 @@
 
 | Year | Count |
 |---|---|
-| 2026 | 82 |
+| 2026 | 83 |
 | 2025 | 57 |
 | 2024 | 58 |
 | 2023 | 56 |
@@ -106,7 +106,7 @@
 | September | 52 | 8.5% |
 | October | 50 | 8.1% |
 | November | 48 | 7.8% |
-| December | 68 | 11.1% |
+| December | 69 | 11.2% |
 
 ---
 
@@ -116,9 +116,9 @@
 |---|---|---|
 | Monday | 57 | 9.3% |
 | Tuesday | 41 | 6.7% |
-| Wednesday | 54 | 8.8% |
+| Wednesday | 55 | 8.9% |
 | Thursday | 92 | 15.0% |
-| Friday | 327 | 53.3% |
+| Friday | 327 | 53.2% |
 | Saturday | 25 | 4.1% |
 | Sunday | 18 | 2.9% |
 
@@ -129,7 +129,7 @@
 | Category | Count |
 |---|---|
 | Main episodes | 540 |
-| (Afterparty) | 29 |
+| (Afterparty) | 30 |
 | (Live) | 11 |
 | (Po Godzinach) | 10 |
 | SP (special) | 7 |
@@ -167,13 +167,13 @@
 | apple | 71 |
 | iphone | 71 |
 | nie | 32 |
-| afterparty | 30 |
+| afterparty | 31 |
 | mac | 24 |
 | macbook | 24 |
 | ipad | 23 |
 | air | 22 |
 | wwdc | 21 |
-| jak | 20 |
+| jak | 21 |
 | nowy | 19 |
 | mini | 17 |
 | wszystko | 17 |
@@ -188,10 +188,10 @@
 
 ## Summary
 
-- **Total episodes:** 614
-- **Total listening time:** 1054h 51m
-- **Average duration:** 103.1 min
-- **Median duration:** 97.4 min
+- **Total episodes:** 615
+- **Total listening time:** 1055h 9m
+- **Average duration:** 102.9 min
+- **Median duration:** 97.2 min
 - **Date range:** 2010-01-28 — 2026-12-23
 
 ---

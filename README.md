@@ -17,11 +17,11 @@ Strona prezentuje interaktywny wykres punktowy pokazujący długość każdego o
 
 | Statystyka | Wartość |
 |------------|---------|
-| Liczba odcinków | 614 |
-| Godziny odsłuchu | 1054.9 |
-| Średnia długość | 103.1 min |
+| Liczba odcinków | 615 |
+| Godziny odsłuchu | 1055.2 |
+| Średnia długość | 102.9 min |
 | Maksymalna długość | 288.65 min |
-| Afterparty | 29 |
+| Afterparty | 30 |
 
 ## 🗂️ Struktura repozytorium
 
