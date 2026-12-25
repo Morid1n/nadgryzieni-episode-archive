@@ -613,3 +613,4 @@
 | 611 | 620.5 | 620: (Afterparty) Czy mam zrobić rebranding Nadgryzionych?                                                   | 2026-12-11   | 0:52:57  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |
 | 612 | 621   | 621: GTA VI i PlayStation Portal – telewizor oddam, pada nie                                                 | 2026-12-18   | 2:58:48  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |
 | 613 | 621.5 | 621: (Afterparty) Gdyby kropek było więcej                                                                   | 2026-12-18   | 1:00:38  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |
+| 614 | 622   | 622: Ślub agentów AI i ich córka                                                                             | 2026-12-23   | 2:10:29  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |

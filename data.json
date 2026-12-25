@@ -13439,12 +13439,35 @@
         "paired_record_key": "rk_a8284933aa3834c8ea249fe3",
         "paired_episode": "621"
       }
+    },
+    {
+      "record_key": "rk_61f1c7276834d0ba46e9cc07",
+      "episode": "622",
+      "title": "622: Ślub agentów AI i ich córka",
+      "date": "2026-12-23",
+      "duration": "2:10:29",
+      "minutes": 130.48,
+      "category": "main",
+      "year": 2026,
+      "url": "https://retrorocketnetwork.pl/622-slub-agentow-ai-i-ich-corka",
+      "hosts": [
+        "Michał Śliwiński",
+        "Thomas Voland",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
+      "hosts_source": "rrn",
+      "hosts_source_url": "https://retrorocketnetwork.pl/622-slub-agentow-ai-i-ich-corka",
+      "hosts_provenance": {
+        "kind": "direct_source",
+        "source_url": "https://retrorocketnetwork.pl/622-slub-agentow-ai-i-ich-corka"
+      }
     }
   ],
   "stats": {
-    "total_episodes": 613,
-    "total_listening_hours": 1052.7,
-    "average_duration": 103.0,
+    "total_episodes": 614,
+    "total_listening_hours": 1054.9,
+    "average_duration": 103.1,
     "min_duration": 0.18,
     "max_duration": 288.65
   },
@@ -13498,5 +13521,5 @@
       "color": "#7bdcb5"
     }
   },
-  "average_duration": 103.0
+  "average_duration": 103.1
 }

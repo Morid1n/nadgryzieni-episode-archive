@@ -4602,6 +4602,21 @@
         "dataset_fingerprint": "847a28a4246bdae40047ade3347b14feb093b0d569358f7a990ad43c960e9ed8"
       }
     },
+    "rk_61f1c7276834d0ba46e9cc07": {
+      "record_key": "rk_61f1c7276834d0ba46e9cc07",
+      "hosts": [
+        "Michał Śliwiński",
+        "Thomas Voland",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
+      "hosts_source": "rrn",
+      "hosts_source_url": "https://retrorocketnetwork.pl/622-slub-agentow-ai-i-ich-corka",
+      "provenance": {
+        "kind": "direct_source",
+        "source_url": "https://retrorocketnetwork.pl/622-slub-agentow-ai-i-ich-corka"
+      }
+    },
     "rk_63885d766f9bf4e4ea55a0cd": {
       "record_key": "rk_63885d766f9bf4e4ea55a0cd",
       "hosts": [
