@@ -136,6 +136,7 @@ _SOCIAL_WORDS = frozenset(
     }
 )
 _HOST_NAME_ALIASES = {
+    "krzysiek kołacz": "Krzysztof Kołacz",
     "tomek pluszczyk": "Thomas Voland",
     "norbert cała": "NPC",
     "norbert": "NPC",

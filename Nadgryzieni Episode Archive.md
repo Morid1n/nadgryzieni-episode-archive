@@ -237,11 +237,11 @@
 | 235 | 268   | 268: W AirPods wyglądam jak stylowy człowiek, czyli jak debil                                                | 2017-02-17   | 1:36:16  | NPC; Wojtek Pietrusiewicz          |
 | 236 | 269   | 269: Apple Watch zamiast iPhone’a                                                                            | 2017-02-24   | 1:41:27  | NPC; Wojtek Pietrusiewicz          |
 | 237 | 270   | 270: Oczywiście mnóstwo kutasów jest                                                                         | 2017-03-03   | 1:59:00  | Jan Mazurczak; Wojtek Pietrusiewicz |
-| 238 | 271   | 271: Porzygałem się, czyli odcinek o iPhone 7 (PRODUCT)RED                                                   | 2017-03-22   | 1:05:42  | Dominik Łada; Krzysiek Kołacz; Wojtek Pietrusiewicz; Wojtek Pokwicki |
+| 238 | 271   | 271: Porzygałem się, czyli odcinek o iPhone 7 (PRODUCT)RED                                                   | 2017-03-22   | 1:05:42  | Dominik Łada; Krzysztof Kołacz; Wojtek Pietrusiewicz; Wojtek Pokwicki |
 | 239 | 272   | 272: Kłamałeś                                                                                                | 2017-03-30   | 1:19:30  | Jan Mazurczak; Wojtek Pietrusiewicz |
 | 240 | 273   | 273: Half-Life 3 potwierdzony!                                                                               | 2017-04-07   | 1:28:17  | NPC; Wojtek Pietrusiewicz; Wojtek Pokwicki |
 | 241 | 274   | 274: Przynajmniej koty nie tupią                                                                             | 2017-04-14   | 1:47:50  | Kinga Ochendowska; Wojtek Pietrusiewicz |
-| 242 | 275   | 275: Star Wars: The Last Jedi – Kolory Zbuntowanego Zwiastunu                                                | 2017-04-18   | 1:26:36  | Krzysiek Kołacz; Wojtek Pietrusiewicz; Wojtek Pokwicki |
+| 242 | 275   | 275: Star Wars: The Last Jedi – Kolory Zbuntowanego Zwiastunu                                                | 2017-04-18   | 1:26:36  | Krzysztof Kołacz; Wojtek Pietrusiewicz; Wojtek Pokwicki |
 | 243 | 276   | 276: Samsung Galaxy S8, Xiaomi Mi6, LG G6 i trochę o iPhone                                                  | 2017-04-21   | 1:11:15  | Dominik Łada; Wojtek Pietrusiewicz |
 | 244 | 277   | 277: Trudno jest złapać kontakt z ludźmi i robić na ulicach                                                  | 2017-04-24   | 2:02:50  | Wojtek Pietrusiewicz; Wojtek Pokwicki |
 | 245 | 278   | 278: Przemyślenia przed WWDC 2017                                                                            | 2017-05-31   | 1:36:42  | Jan Mazurczak; Wojtek Pietrusiewicz |
@@ -265,7 +265,7 @@
 | 263 | 296   | 296: Nasze dygresje mają dygresje (Epizod 3)                                                                 | 2020-01-17   | 1:47:42  | Jan Mazurczak; Wojtek Pietrusiewicz |
 | 264 | 297   | 297: NLEstation 2020, sekret budowy hackintosha, Mac i eGPU, VR, monitory do grania i do grafiki             | 2020-01-26   | 3:32:44  | Thomas Voland; Wojtek Pietrusiewicz |
 | 265 | 298   | 298: Swift Playgrounds, App Store, macOS Catalina i deweloperzy (Epizod 4)                                   | 2020-02-14   | 1:33:54  | Jan Mazurczak; Wojtek Pietrusiewicz |
-| 266 | 299   | 299: (Prawie) Wszystko o klawiaturach mechanicznych                                                          | 2020-02-21   | 1:57:08  | Krzysiek Kołacz; Wojtek Pietrusiewicz |
+| 266 | 299   | 299: (Prawie) Wszystko o klawiaturach mechanicznych                                                          | 2020-02-21   | 1:57:08  | Krzysztof Kołacz; Wojtek Pietrusiewicz |
 | 267 | 300   | 300: Zapowiedź Zapowiedzi Reaktywacji                                                                        | 2021-03-10   | 9:10     | Thomas Voland; Wojtek Pietrusiewicz |
 | 268 | 301   | 301: Surowa Eksperymentalna Reaktywacja                                                                      | 2021-03-12   | 1:31:33  | Thomas Voland; Wojtek Pietrusiewicz |
 | 269 | 302   | 302: Nasz setup audio i wideo                                                                                | 2021-03-19   | 2:20:10  | Thomas Voland; Wojtek Pietrusiewicz |

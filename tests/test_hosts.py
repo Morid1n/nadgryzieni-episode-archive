@@ -51,6 +51,14 @@ class HostNameNormalizationTests(unittest.TestCase):
             host_dedupe_key("Wojtek Pietrusiewicz"),
         )
 
+    def test_kolacz_alias_is_one_host_even_on_cached_records(self):
+        self.assertEqual(normalize_host_name("Krzysiek Kołacz"), "Krzysztof Kołacz")
+        self.assertEqual(normalize_host_name("Krzysiek Grochowski"), "Krzysiek Grochowski")
+        entry = hosts.apply_record_host_corrections(
+            "rk_cache", {"hosts": ["Krzysiek Kołacz", "Krzysztof Kołacz"]}
+        )
+        self.assertEqual(entry["hosts"], ["Krzysztof Kołacz"])
+
     def test_norbert_cala_is_always_published_as_npc(self):
         self.assertEqual(normalize_host_name("Norbert Cała"), "NPC")
         self.assertEqual(normalize_host_name("  NORBERT\u00a0CAŁA  "), "NPC")
