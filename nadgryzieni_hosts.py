@@ -381,7 +381,27 @@ def host_dedupe_key(value: str) -> str:
     return normalize_host_name(value).casefold()
 
 
+# These two legacy RRN pages use “W tym odcinku udział wzięli” rather
+# than the regular host heading. Do not treat arbitrary guests as hosts.
 _RECORD_HOST_OVERRIDES = {
+    key: {
+        "hosts": ["Dominik Łada", "Wojtek Pietrusiewicz"],
+        "hosts_status": "verified",
+        "hosts_source": "rrn",
+        "hosts_source_url": url,
+        "provenance": {
+            "kind": "direct_source",
+            "source_url": url,
+            "basis": "W tym odcinku udział wzięli",
+        },
+        "diagnostics": [],
+    }
+    for key, url in (
+        ("rk_f256987150f9b7767e290569", "https://retrorocketnetwork.pl/nadgryzieni-135-szukamy-pracy-idziemy-do-kina-na-jobs"),
+        ("rk_968a2b4f4418a8b5477dd43b", "https://retrorocketnetwork.pl/nadgryzieni-136-nexus-7-2013-w-porownaniu-z-ipadem-mini"),
+    )
+}
+_RECORD_HOST_OVERRIDES.update({
     "rk_b145e50a91b3e5e88ae300b4": {
         "hosts": ['Steve "Woz" Wozniak'],
         "hosts_status": "verified",
@@ -397,7 +417,7 @@ _RECORD_HOST_OVERRIDES = {
             "host added from explicit user confirmation; structural Prowadzący block was not available",
         ],
     },
-}
+})
 
 
 _RECORD_HOST_EXCLUSIONS = {

@@ -2920,32 +2920,40 @@
       "category": "main",
       "year": 2013,
       "url": "https://retrorocketnetwork.pl/nadgryzieni-135-szukamy-pracy-idziemy-do-kina-na-jobs",
-      "hosts": [],
-      "hosts_status": "not_listed",
+      "hosts": [
+        "Dominik Łada",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
       "hosts_source": "rrn",
       "hosts_source_url": "https://retrorocketnetwork.pl/nadgryzieni-135-szukamy-pracy-idziemy-do-kina-na-jobs",
       "hosts_provenance": {
         "kind": "direct_source",
-        "source_url": "https://retrorocketnetwork.pl/nadgryzieni-135-szukamy-pracy-idziemy-do-kina-na-jobs"
+        "source_url": "https://retrorocketnetwork.pl/nadgryzieni-135-szukamy-pracy-idziemy-do-kina-na-jobs",
+        "basis": "W tym odcinku udział wzięli"
       }
     },
     {
-      "record_key": "rk_466d6b6ab1e3e9b3262436d6",
-      "episode": "135",
-      "title": "135: Szukamy pracy; idziemy do kina na „Jobs”",
+      "record_key": "rk_968a2b4f4418a8b5477dd43b",
+      "episode": "136",
+      "title": "136: Nexus 7 (2013) w porównaniu z iPadem mini",
       "date": "2013-08-30",
       "duration": "58:30",
       "minutes": 58.5,
       "category": "main",
       "year": 2013,
-      "url": "https://retrorocketnetwork.pl/nadgryzieni-135-szukamy-pracy-idziemy-do-kina-na-jobs",
-      "hosts": [],
-      "hosts_status": "not_listed",
+      "url": "https://retrorocketnetwork.pl/nadgryzieni-136-nexus-7-2013-w-porownaniu-z-ipadem-mini",
+      "hosts": [
+        "Dominik Łada",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
       "hosts_source": "rrn",
-      "hosts_source_url": "https://retrorocketnetwork.pl/nadgryzieni-135-szukamy-pracy-idziemy-do-kina-na-jobs",
+      "hosts_source_url": "https://retrorocketnetwork.pl/nadgryzieni-136-nexus-7-2013-w-porownaniu-z-ipadem-mini",
       "hosts_provenance": {
         "kind": "direct_source",
-        "source_url": "https://retrorocketnetwork.pl/nadgryzieni-135-szukamy-pracy-idziemy-do-kina-na-jobs"
+        "source_url": "https://retrorocketnetwork.pl/nadgryzieni-136-nexus-7-2013-w-porownaniu-z-ipadem-mini",
+        "basis": "W tym odcinku udział wzięli"
       }
     },
     {

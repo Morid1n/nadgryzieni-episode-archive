@@ -281,6 +281,11 @@ button {
     white-space: nowrap;
 }
 
+.update-status:not([data-state="ready"]) .status-dot {
+    background: currentColor;
+    box-shadow: none;
+}
+
 .status-dot {
     width: 7px;
     height: 7px;
@@ -1339,7 +1344,7 @@ html[data-theme="dark"] .theme-icon::after {
 .yearly-column-fill {
     display: block;
     flex-shrink: 0;
-    min-height: 7px;
+    min-height: 1px;
     border-radius: 6px 6px 2px 2px;
     background: var(--teal);
     transition: height 0.5s ease, background-color 0.2s ease;
@@ -2002,6 +2007,20 @@ html[data-theme="dark"] .theme-icon::after {
 
     .yearly-episode-chart {
         height: 200px;
+        gap: 5px;
+    }
+
+    .yearly-column {
+        min-width: 0;
+    }
+
+    .yearly-axis {
+        margin-top: 50px;
+    }
+
+    .yearly-column-label {
+        top: calc(100% + 15px);
+        transform: translateX(-50%) rotate(-58deg);
     }
 
     .yearly-duration-row {

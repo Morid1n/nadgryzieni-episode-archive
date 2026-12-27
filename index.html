@@ -24,8 +24,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=169">
-    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <link rel="stylesheet" href="style.css?v=170">
+    <script src="assets/vendor/chart.js-4.4.1/chart.umd.js"></script>
 </head>
 <body>
     <a class="skip-link" href="#main-content">Przejdź do treści</a>
@@ -45,7 +45,7 @@
                     <a href="#episodes">Archiwum</a>
                 </nav>
                 <div class="header-actions">
-                    <span class="update-status"><span class="status-dot" aria-hidden="true"></span> Dane online</span>
+                    <span class="update-status" role="status" data-state="loading"><span class="status-dot" aria-hidden="true"></span><span id="data-status">Ładowanie…</span></span>
                     <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Włącz tryb ciemny">
                         <span class="theme-icon" aria-hidden="true"></span>
                         <span id="theme-label">Tryb ciemny</span>
@@ -185,7 +185,7 @@
                             <div class="chart-tooltip" id="chart-tooltip" role="tooltip" hidden></div>
                         </div>
                     </div>
-                    <p class="chart-hint" id="chart-hint" aria-live="polite">Najedź na punkt, aby zobaczyć szczegóły odcinka.</p>
+                    <p class="chart-hint" id="chart-hint" aria-live="polite"></p>
                 </div>
             </section>
 
@@ -259,11 +259,11 @@
                                 <span class="card-eyebrow">AKTYWNOŚĆ</span>
                                 <h3>Odcinki w roku</h3>
                             </div>
-                            <span class="pattern-note">2021—2026</span>
+                            <span class="pattern-note" id="yearly-chart-range">—</span>
                         </div>
-                        <div class="yearly-episode-chart" id="yearly-episode-chart" role="img" aria-label="Liczba odcinków w latach 2021—2026"></div>
-                        <div class="yearly-axis" aria-hidden="true"><span>2021</span><span>2026 YTD</span></div>
-                        <p class="yearly-chart-hint">2026 jest oznaczony jako rok trwający.</p>
+                        <div class="yearly-episode-chart" id="yearly-episode-chart" role="img" aria-label="Liczba odcinków według roku"></div>
+                        <div class="yearly-axis" aria-hidden="true"><span id="yearly-axis-start"></span><span id="yearly-axis-end"></span></div>
+                        <p class="yearly-chart-hint" id="yearly-current-hint"></p>
                     </article>
                     <article class="yearly-panel">
                         <div class="pattern-card-header">
@@ -273,7 +273,7 @@
                             </div>
                             <span class="pattern-note">minuty</span>
                         </div>
-                        <div class="yearly-duration-chart" id="yearly-duration-chart" role="img" aria-label="Mediana i średnia długość odcinków w latach 2021—2026"></div>
+                        <div class="yearly-duration-chart" id="yearly-duration-chart" role="img" aria-label="Mediana i średnia długości odcinków według roku"></div>
                         <div class="yearly-legend" aria-hidden="true"><span><i class="yearly-legend-median"></i>mediana</span><span><i class="yearly-legend-mean"></i>średnia</span></div>
                         <p class="yearly-stat-explainer"><strong>Mediana</strong> to środkowa długość: połowa odcinków jest krótsza, a połowa dłuższa. <strong>Średnia</strong> to suma wszystkich długości podzielona przez liczbę odcinków, więc długie rozmowy wpływają na nią mocniej.</p>
                         <p class="yearly-chart-hint">Mediana pokazuje typowy odcinek; średnia uwzględnia dłuższe rozmowy.</p>
@@ -281,7 +281,7 @@
                 </div>
                 <div class="yearly-table-wrap">
                     <table class="yearly-table">
-                        <caption class="sr-only">Szczegółowe statystyki roczne od 2021 do 2026</caption>
+                        <caption class="sr-only" id="yearly-caption">Szczegółowe statystyki roczne</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Rok</th>
@@ -313,11 +313,11 @@
                         <label class="search-field">
                             <span class="sr-only">Szukaj odcinka</span>
                             <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg>
-                            <input id="episode-search" type="search" placeholder="Szukaj po tytule lub numerze…" autocomplete="off">
+                            <input id="episode-search" type="search" disabled placeholder="Szukaj po tytule lub numerze…" autocomplete="off">
                         </label>
                         <label class="select-field">
                             <span class="sr-only">Filtruj po roku</span>
-                            <select id="year-filter" aria-label="Filtruj po roku">
+                            <select id="year-filter" disabled aria-label="Filtruj po roku">
                                 <option value="all">Wszystkie lata</option>
                             </select>
                         </label>
@@ -333,7 +333,7 @@
                         <span>Spróbuj innego numeru, tytułu lub roku.</span>
                     </div>
                     <div class="archive-footer">
-                        <button class="button button-secondary" id="load-more" type="button">Pokaż więcej</button>
+                        <button class="button button-secondary" id="load-more" type="button" hidden>Pokaż więcej</button>
                     </div>
                 </div>
             </section>
@@ -353,6 +353,6 @@
             </div>
         </footer>
     </div>
-    <script src="script.js?v=169"></script>
+    <script src="script.js?v=170"></script>
 </body>
 </html>

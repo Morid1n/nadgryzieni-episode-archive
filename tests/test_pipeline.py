@@ -983,11 +983,41 @@ class PipelineHardeningTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     pipeline._normalise_git_paths([unsafe])
 
+    def test_archive_preserves_distinct_august_2013_sources_and_kolacz(self):
+        data = json.loads((REPO_DIR / "data.json").read_text(encoding="utf-8"))
+        rows, _ = pipeline.parse_archive(REPO_DIR / "Nadgryzieni Episode Archive.md")
+        pipeline.attach_existing_data(rows, data)
+        manifest = pipeline.load_host_metadata(record_rows=rows)
+        pipeline.apply_host_metadata(rows, manifest, strict=True)
+        pipeline.validate_generated_data(data, rows)
+        self.assertEqual(pipeline.generate_data_json(rows), data)
+        expected = [
+            ("135", "2013-08-23", "43:56", "135: Szukamy pracy; idziemy do kina na „Jobs”",
+             "nadgryzieni-135-szukamy-pracy-idziemy-do-kina-na-jobs"),
+            ("136", "2013-08-30", "58:30", "136: Nexus 7 (2013) w porównaniu z iPadem mini",
+             "nadgryzieni-136-nexus-7-2013-w-porownaniu-z-ipadem-mini"),
+        ]
+        for number, date, duration, title, slug in expected:
+            matches = [r for r in rows if r["episode"] == number]
+            self.assertEqual(len(matches), 1)
+            row = matches[0]
+            self.assertEqual((row["date"], row["duration"], row["title"]), (date, duration, title))
+            self.assertEqual(row["url"], "https://retrorocketnetwork.pl/" + slug)
+            self.assertEqual(row["hosts"], ["Dominik Łada", "Wojtek Pietrusiewicz"])
+        self.assertFalse(any("Krzysiek Kołacz" in r["hosts"] for r in rows))
+        credited = {r["episode"] for r in rows if "Krzysztof Kołacz" in r["hosts"]}
+        self.assertTrue({"271", "275", "280", "281", "299", "492"}.issubset(credited))
+
     def test_archive_upcoming_and_woz_invariants_are_preserved(self):
         data = json.loads((REPO_DIR / "data.json").read_text(encoding="utf-8"))
         upcoming = json.loads((REPO_DIR / "upcoming.json").read_text(encoding="utf-8"))
         episode_ids = {str(row.get("episode")) for row in data["episodes"]}
-        self.assertEqual(len(data["episodes"]), 593)
+        rows, _ = pipeline.parse_archive(REPO_DIR / "Nadgryzieni Episode Archive.md")
+        self.assertGreaterEqual(len(rows), 615)  # Preserve the reviewed archive, allow growth.
+        self.assertEqual(len(data["episodes"]), len(rows))
+        self.assertEqual(data["stats"]["total_episodes"], len(rows))
+        self.assertEqual([(r["episode"], r["date"], r["title"], r["duration"], r["hosts"]) for r in rows],
+                         [(e["episode"], e["date"], e["title"], e["duration"], e["hosts"]) for e in data["episodes"]])
         self.assertTrue({"605", "605.5", "606", "607", "607.5", "608", "608.5", "609", "609.5", "610", "610.5", "611", "611.5"}.issubset(episode_ids))
         self.assertEqual(upcoming["schema_version"], 2)
         self.assertEqual(upcoming["source_url"], "https://www.youtube.com/@imagazinepl/streams")

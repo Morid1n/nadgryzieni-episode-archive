@@ -3390,24 +3390,6 @@
         "dataset_fingerprint": "847a28a4246bdae40047ade3347b14feb093b0d569358f7a990ad43c960e9ed8"
       }
     },
-    "rk_466d6b6ab1e3e9b3262436d6": {
-      "record_key": "rk_466d6b6ab1e3e9b3262436d6",
-      "hosts": [],
-      "hosts_status": "not_listed",
-      "hosts_source": "rrn",
-      "hosts_source_url": "https://retrorocketnetwork.pl/nadgryzieni-135-szukamy-pracy-idziemy-do-kina-na-jobs",
-      "provenance": {
-        "kind": "direct_source",
-        "source_url": "https://retrorocketnetwork.pl/nadgryzieni-135-szukamy-pracy-idziemy-do-kina-na-jobs"
-      },
-      "diagnostics": [
-        "no structural Prowadzący block found"
-      ],
-      "audit": {
-        "parser_version": "nadgryzieni-hosts/2.2",
-        "dataset_fingerprint": "847a28a4246bdae40047ade3347b14feb093b0d569358f7a990ad43c960e9ed8"
-      }
-    },
     "rk_4676e8717c5f36f97ca859d6": {
       "record_key": "rk_4676e8717c5f36f97ca859d6",
       "hosts": [
@@ -6800,6 +6782,22 @@
         "parser_version": "nadgryzieni-hosts/2.2",
         "dataset_fingerprint": "847a28a4246bdae40047ade3347b14feb093b0d569358f7a990ad43c960e9ed8"
       }
+    },
+    "rk_968a2b4f4418a8b5477dd43b": {
+      "record_key": "rk_968a2b4f4418a8b5477dd43b",
+      "hosts": [
+        "Dominik Łada",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
+      "hosts_source": "rrn",
+      "hosts_source_url": "https://retrorocketnetwork.pl/nadgryzieni-136-nexus-7-2013-w-porownaniu-z-ipadem-mini",
+      "provenance": {
+        "kind": "direct_source",
+        "source_url": "https://retrorocketnetwork.pl/nadgryzieni-136-nexus-7-2013-w-porownaniu-z-ipadem-mini",
+        "basis": "W tym odcinku udział wzięli"
+      },
+      "diagnostics": []
     },
     "rk_975cddf8864d95803a96a616": {
       "record_key": "rk_975cddf8864d95803a96a616",
@@ -10625,21 +10623,19 @@
     },
     "rk_f256987150f9b7767e290569": {
       "record_key": "rk_f256987150f9b7767e290569",
-      "hosts": [],
-      "hosts_status": "not_listed",
+      "hosts": [
+        "Dominik Łada",
+        "Wojtek Pietrusiewicz"
+      ],
+      "hosts_status": "verified",
       "hosts_source": "rrn",
       "hosts_source_url": "https://retrorocketnetwork.pl/nadgryzieni-135-szukamy-pracy-idziemy-do-kina-na-jobs",
       "provenance": {
         "kind": "direct_source",
-        "source_url": "https://retrorocketnetwork.pl/nadgryzieni-135-szukamy-pracy-idziemy-do-kina-na-jobs"
+        "source_url": "https://retrorocketnetwork.pl/nadgryzieni-135-szukamy-pracy-idziemy-do-kina-na-jobs",
+        "basis": "W tym odcinku udział wzięli"
       },
-      "diagnostics": [
-        "no structural Prowadzący block found"
-      ],
-      "audit": {
-        "parser_version": "nadgryzieni-hosts/2.2",
-        "dataset_fingerprint": "847a28a4246bdae40047ade3347b14feb093b0d569358f7a990ad43c960e9ed8"
-      }
+      "diagnostics": []
     },
     "rk_f289cc69bd2df36e5508fed0": {
       "record_key": "rk_f289cc69bd2df36e5508fed0",

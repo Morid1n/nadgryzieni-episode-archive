@@ -1,7 +1,7 @@
 # Nadgryzieni — Statistics
 
 > Generated from the episode archive: `Nadgryzieni Episode Archive.md`
-> Last updated: 2026-12-25
+> Last updated: 2026-12-27
 
 ---
 
@@ -175,7 +175,7 @@
 | wwdc | 21 |
 | jak | 21 |
 | nowy | 19 |
-| mini | 17 |
+| mini | 18 |
 | wszystko | 17 |
 | wrażenia | 17 |
 | jest | 16 |
@@ -196,4 +196,4 @@
 
 ---
 
-*Last updated: 2026-12-25*
+*Last updated: 2026-12-27*

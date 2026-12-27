@@ -1,7 +1,7 @@
 // ===== Nadgryzieni / archive experience =====
 // The data file remains the source of truth; presentation is layered on top.
 
-const DATA_VERSION = 169;
+const DATA_VERSION = 170;
 const SYSTEM_THEME_QUERY = '(prefers-color-scheme: dark)';
 const PAGE_SIZE = 12;
 const YEARLY_STATS_START = 2021;
@@ -474,8 +474,10 @@ function renderDurationBars() {
     });
 }
 
-function getYearlyStats() {
-    const currentYear = Number(normalizedEpisodes.at(-1)?.date.slice(0, 4));
+function getYearlyStats(now = new Date()) {
+    const currentYear = Number(new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'Europe/Warsaw', year: 'numeric',
+    }).format(now));
     const grouped = normalizedEpisodes.reduce((result, episode) => {
         const year = Number(getEpisodeYear(episode));
         if (!Number.isFinite(year) || year < YEARLY_STATS_START) {
@@ -496,11 +498,10 @@ function getYearlyStats() {
         });
         const monthCount = new Set(dates.map((date) => date.slice(0, 7))).size;
         const isCurrentYear = Number(year) === currentYear;
-        const coverage = isCurrentYear
-            ? `${getShortMonth(dates[0])}—${getShortMonth(dates.at(-1))} · YTD`
-            : monthCount === 12
-                ? 'Pełny rok'
-                : `${getShortMonth(dates[0])}—${getShortMonth(dates.at(-1))} · częściowy`;
+        const months = monthCount === 1 ? getShortMonth(dates[0])
+            : `${getShortMonth(dates[0])}—${getShortMonth(dates.at(-1))}`;
+        const coverage = isCurrentYear ? months
+            : monthCount === 12 ? 'Pełny rok' : `${months} · częściowy`;
         return {
             year: Number(year),
             episodes,
@@ -519,14 +520,25 @@ function getYearlyStats() {
     });
 }
 
-function renderYearlyStats() {
-    const rows = getYearlyStats();
+function renderYearlyStats(now) {
+    const rows = getYearlyStats(now);
     const episodeChart = $('#yearly-episode-chart');
     const durationChart = $('#yearly-duration-chart');
     const tableBody = $('#yearly-stats-body');
     if (!rows.length || !episodeChart || !durationChart || !tableBody) {
         return;
     }
+
+    const first = rows[0];
+    const last = rows.at(-1);
+    const range = `${first.year}—${last.year}`;
+    setText('#yearly-chart-range', range);
+    setText('#yearly-axis-start', String(first.year));
+    setText('#yearly-axis-end', getYearLabel(last));
+    setText('#yearly-caption', `Szczegółowe statystyki roczne od ${first.year} do ${last.year}`);
+    episodeChart.setAttribute('aria-label', `Liczba odcinków w latach ${range}`);
+    durationChart.setAttribute('aria-label', `Mediana i średnia długości odcinków w latach ${range}`);
+    setText('#yearly-current-hint', last.isCurrentYear ? `* ${last.year} to rok trwający.` : '');
 
     const mostEpisodes = rows.reduce((best, row) => row.count > best.count ? row : best, rows[0]);
     const mostHours = rows.reduce((best, row) => row.totalHours > best.totalHours ? row : best, rows[0]);
@@ -537,13 +549,13 @@ function renderYearlyStats() {
     setText('#yearly-highlight-hours-meta', `${getYearLabel(mostHours)} · ${mostHours.count} odcinków`);
     setText('#yearly-highlight-median', `${formatNumber(longestMedian.median)} min`);
     setText('#yearly-highlight-median-meta', `${getYearLabel(longestMedian)} · mediana`);
-    setText('#yearly-analysis-range', `Zakres szczegółowej analizy: ${rows[0].year}—${rows.at(-1).year}`);
+    setText('#yearly-analysis-range', `Zakres szczegółowej analizy: ${range}`);
     setText('#yearly-analysis-summary', `Liczba, długość i rytm publikacji od ${rows[0].year} do ${rows.at(-1).year}. Dane pokazują także niepełne okresy.`);
-    const partialPeriods = rows.filter((row) => row.coverage !== 'Pełny rok').map((row) => `${row.year}: ${row.coverage}`).join(' · ');
+    const partialPeriods = rows.filter((row) => row.coverage !== 'Pełny rok').map((row) => `${getYearLabel(row)}: ${row.coverage}`).join(' · ');
     setText('#yearly-coverage-note', partialPeriods || 'Wszystkie lata obejmują pełny zakres danych');
     const currentRow = rows.find((row) => row.isCurrentYear);
     setText('#yearly-table-note', currentRow
-        ? `Wartości dla ${currentRow.year} obejmują ${currentRow.coverage.replace(' · YTD', '')} ${currentRow.year} i są oznaczone jako YTD; nie porównuj ich bezpośrednio z pełnym rokiem.`
+        ? `Wartości dla ${currentRow.year} obejmują ${currentRow.coverage} ${currentRow.year} i są oznaczone jako YTD; nie porównuj ich bezpośrednio z pełnym rokiem.`
         : 'Wartości roczne są obliczane bezpośrednio z danych archiwum.');
 
     const maxCount = Math.max(...rows.map((row) => row.count), 1);
@@ -556,7 +568,7 @@ function renderYearlyStats() {
         value.textContent = integerFormatter.format(row.count);
         const fill = document.createElement('span');
         fill.className = 'yearly-column-fill';
-        fill.style.height = `${Math.max(6, (row.count / maxCount) * 100)}%`;
+        fill.style.height = `${(row.count / maxCount) * 100}%`;
         const label = document.createElement('span');
         label.className = 'yearly-column-label';
         label.textContent = row.isCurrentYear ? `${row.year}*` : String(row.year);
@@ -758,20 +770,31 @@ function episodeTickLabel(value) {
 }
 
 function renderChart() {
-    if (!chartData || !normalizedEpisodes.length || typeof Chart === 'undefined') {
-        return;
+    if (!chartData || !normalizedEpisodes.length) return;
+    try {
+        if (typeof Chart === 'undefined') throw new Error('Chart.js unavailable');
+        drawTimeline();
+        setText('#chart-hint', 'Najedź na punkt, aby zobaczyć szczegóły odcinka.');
+    } catch (error) {
+        chartInstance = null;
+        const scroll = $('#chart-scroll');
+        if (scroll) scroll.hidden = true;
+        setText('#chart-hint', 'Wykres jest chwilowo niedostępny. Długości odcinków znajdziesz w archiwum.');
+        console.warn('Timeline unavailable:', error);
     }
+}
+
+function drawTimeline() {
     const canvas = $('#episode-chart');
-    if (!canvas) {
-        return;
-    }
+    const context = canvas?.getContext('2d');
+    if (!context) throw new Error('Canvas 2D context unavailable');
     const colors = chartTokens();
     hideChartTooltip();
     setChartLayout();
     chartInstance?.destroy();
 
     Chart.defaults.font.family = 'Manrope, sans-serif';
-    chartInstance = new Chart(canvas.getContext('2d'), {
+    chartInstance = new Chart(context, {
         type: 'line',
         data: {
             datasets: [{
@@ -877,6 +900,10 @@ function renderChart() {
             },
         }],
     });
+    if (!chartInstance.ctx || !chartInstance.canvas) {
+        chartInstance.destroy?.();
+        throw new Error('Chart.js failed to acquire a canvas context');
+    }
 }
 
 function createEpisodeCard(episode) {
@@ -1014,6 +1041,16 @@ function bindInteractions() {
     });
 }
 
+function setDataState(ready) {
+    const badge = $('.update-status');
+    if (badge) badge.dataset.state = ready ? 'ready' : 'error';
+    setText('#data-status', ready ? 'Dane online' : 'Brak danych');
+    for (const selector of ['#episode-search', '#year-filter']) {
+        const control = $(selector);
+        if (control) control.disabled = !ready;
+    }
+}
+
 async function loadData() {
     try {
         const response = await fetch(`data.json?v=${DATA_VERSION}`);
@@ -1023,6 +1060,10 @@ async function loadData() {
         chartData = await response.json();
         rawEpisodes = Array.isArray(chartData.episodes) ? chartData.episodes : [];
         normalizedEpisodes = normalizeEpisodes(rawEpisodes);
+        if (!normalizedEpisodes.length || normalizedEpisodes.length !== rawEpisodes.length
+            || chartData.stats?.total_episodes !== rawEpisodes.length) {
+            throw new Error('Empty or inconsistent archive');
+        }
         renderStats(chartData);
         renderLatestRelease();
         renderHostsSummary();
@@ -1033,8 +1074,15 @@ async function loadData() {
         populateYearFilter();
         renderArchive();
         renderChart();
+        setDataState(true);
     } catch (error) {
         console.error('Error loading Nadgryzieni data:', error);
+        setDataState(false);
+        setText('#latest-release-title', 'Dane chwilowo niedostępne');
+        setText('#latest-release-foot', 'Spróbuj odświeżyć stronę.');
+        setText('#chart-hint', '');
+        const more = $('#load-more');
+        if (more) more.hidden = true;
         ['#total-episodes', '#total-hours', '#avg-duration', '#max-duration'].forEach((selector) => setText(selector, '—'));
         const scroll = $('#chart-scroll');
         if (scroll) {

@@ -120,15 +120,22 @@ console.log(JSON.stringify({{
         )
         self.assertEqual(result, {"paired": False, "episodeIds": ["603.5"]})
 
-    def test_current_data_renders_latest_paired_release(self):
-        result = self.evaluate_latest_release(self.data["episodes"])
-        self.assertEqual(result, {"paired": True, "episodeIds": ["611", "611.5"]})
+    def test_latest_release_tracks_the_end_of_the_archive(self):
+        episodes = self.data["episodes"]
+        previous, latest = episodes[-2:]
+        pair = {row["category"]: row["episode"] for row in (previous, latest)}
+        paired = (set(pair) == {"main", "afterparty"}
+                  and pair["main"].split(".")[0] == pair["afterparty"].split(".")[0])
+        expected = [pair["main"], pair["afterparty"]] if paired else [latest["episode"]]
+        self.assertEqual(self.evaluate_latest_release(episodes),
+                         {"paired": paired, "episodeIds": expected})
 
-    def test_current_data_contains_latest_afterparty_release(self):
-        latest = self.data["episodes"][-1]
-        self.assertEqual(latest["episode"], "611.5")
-        self.assertEqual(latest["category"], "afterparty")
-        self.assertTrue(latest["url"])
+    def test_historical_pair_still_renders_and_retains_its_links(self):
+        pair = [e for e in self.data["episodes"] if e["episode"] in ("611", "611.5")]
+        self.assertEqual([e["category"] for e in pair], ["main", "afterparty"])
+        self.assertTrue(all(e["url"] for e in pair))
+        self.assertEqual(self.evaluate_latest_release(pair),
+                         {"paired": True, "episodeIds": ["611", "611.5"]})
 
 
 if __name__ == "__main__":

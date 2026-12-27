@@ -145,8 +145,8 @@
 | 143 | 132   | 132: iPad only!                                                                                              | 2013-07-22   | 55:12    | Michał Śliwiński                   |
 | 144 | 133   | 133: Sprzedałem wszystko co miałem … i nerkę                                                                 | 2013-08-05   | 46:27    | Brak danych                        |
 | 145 | 134   | 134: Jesteśmy zaniepokojeni                                                                                  | 2013-08-09   | 42:55    | Brak danych                        |
-| 146 | 135   | 135: Szukamy pracy; idziemy do kina na „Jobs”                                                                | 2013-08-23   | 43:56    | Brak danych                        |
-| 147 | 135   | 135: Szukamy pracy; idziemy do kina na „Jobs”                                                                | 2013-08-30   | 58:30    | Brak danych                        |
+| 146 | 135   | 135: Szukamy pracy; idziemy do kina na „Jobs”                                                                | 2013-08-23   | 43:56    | Dominik Łada; Wojtek Pietrusiewicz |
+| 147 | 136   | 136: Nexus 7 (2013) w porównaniu z iPadem mini                                                               | 2013-08-30   | 58:30    | Dominik Łada; Wojtek Pietrusiewicz |
 | 148 | 137   | 137: Prawie wszystko o iPhone 5c i 5s                                                                        | 2013-09-13   | 1:11:43  | Brak danych                        |
 | 149 | 138   | 138: Wrażenia z iPhone’a 5S po tygodniu                                                                      | 2013-10-03   | 52:16    | Brak danych                        |
 | 150 | 139   | 139: Wspólne oglądanie premiery iPadów w Applecaffe!                                                         | 2013-10-18   | 44:29    | Brak danych                        |
