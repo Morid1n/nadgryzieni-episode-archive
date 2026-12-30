@@ -615,3 +615,5 @@
 | 613 | 621.5 | 621: (Afterparty) Gdyby kropek było więcej                                                                   | 2026-12-18   | 1:00:38  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |
 | 614 | 622   | 622: Ślub agentów AI i ich córka                                                                             | 2026-12-23   | 2:10:29  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |
 | 615 | 622.5 | 622: (Afterparty) Spałem jak koza                                                                            | 2026-12-23   | 0:17:47  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |
+| 616 | 623   | 623: Sztuczna inteligencja wymyka się spod kontroli?                                                         | 2026-12-30   | 1:50:19  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |
+| 617 | 623.5 | 623: (Afterparty) Czuję brak kabla na sobie                                                                  | 2026-12-30   | 1:15:22  | Michał Śliwiński; Thomas Voland; Wojtek Pietrusiewicz |

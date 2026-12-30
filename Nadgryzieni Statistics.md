@@ -1,7 +1,7 @@
 # Nadgryzieni — Statistics
 
 > Generated from the episode archive: `Nadgryzieni Episode Archive.md`
-> Last updated: 2026-12-27
+> Last updated: 2026-12-30
 
 ---
 
@@ -9,9 +9,9 @@
 
 | Metric | Value |
 |---|---|
-| **Total episodes** | 615 |
-| **Date range** | 2010-01-28 — 2026-12-23 |
-| **Episodes with duration** | 615 |
+| **Total episodes** | 617 |
+| **Date range** | 2010-01-28 — 2026-12-30 |
+| **Episodes with duration** | 617 |
 | **Episodes without duration** | 0 |
 
 ---
@@ -20,7 +20,7 @@
 
 | Metric | Value |
 |---|---|
-| **Total listening time** | 1055h 9m (1055.2 hours) |
+| **Total listening time** | 1058h 14m (1058.2 hours) |
 | **Average duration** | 102.9 min (1.7h) |
 | **Median duration** | 97.2 min (1.6h) |
 | **Longest episode** | 288.6 min |
@@ -50,7 +50,7 @@
 | 2023 | 56 | 144.4 min |
 | 2024 | 58 | 133.3 min |
 | 2025 | 57 | 128.3 min |
-| 2026 | 83 | 119.0 min |
+| 2026 | 85 | 118.4 min |
 
 ---
 
@@ -60,8 +60,8 @@
 |---|---|---|
 | Under 30 min | 46 | 7.5% |
 | 30 min – 1 hour | 95 | 15.4% |
-| 1 hour – 2 hours | 256 | 41.6% |
-| 2 hours – 3 hours | 164 | 26.7% |
+| 1 hour – 2 hours | 258 | 41.8% |
+| 2 hours – 3 hours | 164 | 26.6% |
 | 3 hours – 4 hours | 51 | 8.3% |
 | Over 4 hours | 3 | 0.5% |
 
@@ -71,7 +71,7 @@
 
 | Year | Count |
 |---|---|
-| 2026 | 83 |
+| 2026 | 85 |
 | 2025 | 57 |
 | 2024 | 58 |
 | 2023 | 56 |
@@ -100,13 +100,13 @@
 | March | 51 | 8.3% |
 | April | 46 | 7.5% |
 | May | 48 | 7.8% |
-| June | 52 | 8.5% |
-| July | 57 | 9.3% |
-| August | 44 | 7.2% |
-| September | 52 | 8.5% |
+| June | 52 | 8.4% |
+| July | 57 | 9.2% |
+| August | 44 | 7.1% |
+| September | 52 | 8.4% |
 | October | 50 | 8.1% |
 | November | 48 | 7.8% |
-| December | 69 | 11.2% |
+| December | 71 | 11.5% |
 
 ---
 
@@ -114,11 +114,11 @@
 
 | Day | Count | % |
 |---|---|---|
-| Monday | 57 | 9.3% |
-| Tuesday | 41 | 6.7% |
-| Wednesday | 55 | 8.9% |
-| Thursday | 92 | 15.0% |
-| Friday | 327 | 53.2% |
+| Monday | 57 | 9.2% |
+| Tuesday | 41 | 6.6% |
+| Wednesday | 57 | 9.2% |
+| Thursday | 92 | 14.9% |
+| Friday | 327 | 53.0% |
 | Saturday | 25 | 4.1% |
 | Sunday | 18 | 2.9% |
 
@@ -128,8 +128,8 @@
 
 | Category | Count |
 |---|---|
-| Main episodes | 540 |
-| (Afterparty) | 30 |
+| Main episodes | 541 |
+| (Afterparty) | 31 |
 | (Live) | 11 |
 | (Po Godzinach) | 10 |
 | SP (special) | 7 |
@@ -167,7 +167,7 @@
 | apple | 71 |
 | iphone | 71 |
 | nie | 32 |
-| afterparty | 31 |
+| afterparty | 32 |
 | mac | 24 |
 | macbook | 24 |
 | ipad | 23 |
@@ -182,18 +182,18 @@
 | pierwsze | 14 |
 | nowe | 13 |
 | czy | 13 |
-| dla | 12 |
+| się | 13 |
 
 ---
 
 ## Summary
 
-- **Total episodes:** 615
-- **Total listening time:** 1055h 9m
+- **Total episodes:** 617
+- **Total listening time:** 1058h 14m
 - **Average duration:** 102.9 min
 - **Median duration:** 97.2 min
-- **Date range:** 2010-01-28 — 2026-12-23
+- **Date range:** 2010-01-28 — 2026-12-30
 
 ---
 
-*Last updated: 2026-12-27*
+*Last updated: 2026-12-30*
