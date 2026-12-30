@@ -1077,6 +1077,12 @@ def fetch_rss(max_retries: int = 3) -> bytes:
 
 # ── RSS Parsing ──────────────────────────────────────────────────────────────
 
+def rss_source_url(entry):
+    link = (entry.findtext('link') or '').strip()
+    guid = (entry.findtext('guid') or '').strip()
+    return _canonical_episode_source_url(link or (guid if guid.startswith('http') else ''))
+
+
 def parse_rss_items(xml_bytes: bytes) -> list[dict]:
     """Parse RSS XML and return list of episode dicts with title, date, duration, url."""
     root = ET.fromstring(xml_bytes)
@@ -1086,8 +1092,6 @@ def parse_rss_items(xml_bytes: bytes) -> list[dict]:
         pubdate_el = entry.find("pubDate")
         duration_el = entry.find(".//itunes:duration", RSS_NS)
         guid_el = entry.find("guid")
-        link_el = entry.find("link")
-
         if title_el is None or pubdate_el is None:
             continue
 
@@ -1095,13 +1099,8 @@ def parse_rss_items(xml_bytes: bytes) -> list[dict]:
         pubdate = pubdate_el.text.strip() if pubdate_el.text else ""
         duration = duration_el.text.strip() if duration_el is not None and duration_el.text else ""
         guid = guid_el.text.strip() if guid_el is not None and guid_el.text else ""
-        link = link_el.text.strip() if link_el is not None and link_el.text else ""
-        if not link and guid.startswith("http"):
-            link = guid
-        if not link:
-            continue
         try:
-            link = _canonical_episode_source_url(link)
+            link = rss_source_url(entry)
         except ValueError:
             continue
 
@@ -1499,7 +1498,7 @@ def _parse_patreon_rss(xml_bytes: bytes) -> list[dict]:
     return posts
 
 
-def merge_patreon_episodes(existing_ep_numbers: set, new_episodes: list) -> list:
+def merge_patreon_episodes(existing_ep_numbers: set, new_episodes: list, *, verified=None) -> list:
     """Check Patreon for afterparty episodes not in the regular feed.
 
     Patreon Afterparty episodes share episode numbers with main episodes
@@ -1509,7 +1508,7 @@ def merge_patreon_episodes(existing_ep_numbers: set, new_episodes: list) -> list
     Only adds episodes that are not already in the archive or new_episodes list.
     Returns a list of new Patreon episode dicts.
     """
-    patreon_posts = fetch_patreon_posts()
+    patreon_posts = fetch_patreon_posts() if verified is None else verified
     if not patreon_posts:
         return []
 
@@ -3636,6 +3635,20 @@ def run_pipeline(dry: bool = False, force: bool = False, refresh_hosts: bool = F
     log.info("Step 1: Fetching RSS feed...")
     xml_bytes = fetch_rss()
     items = parse_rss_items(xml_bytes)
+    daily = os.environ.get("NADGRYZIENI_RUN_KIND") == "daily"
+    if daily:
+        import nadgryzieni_daily as discovery
+        if not dry:
+            repo = str(REPO_DIR)
+            _ensure_main_branch(repo)
+            if (_git_staged_paths(repo) or _local_commits_ahead_of_origin(repo) is not False
+                    or subprocess.run(["git", "diff", "--quiet", "HEAD", "--", *PUBLISH_PATHS], cwd=repo).returncode):
+                raise RuntimeError("Unpublished local changes; inspect before archive update")
+        source_urls = {item["url"] for item in items}
+        if (not items or len(items) != len(ET.fromstring(xml_bytes).findall("./channel/item"))
+                or len(source_urls) != len(items)
+                or any(not url.startswith("https://retrorocketnetwork.pl/") for url in source_urls)):
+            raise ValueError("Incomplete RRN feed or invalid episode URLs")
     log.info(f"  Parsed {len(items)} episodes from RSS")
 
     # Preserve known URLs and refresh them from the current RSS feed.
@@ -3662,6 +3675,12 @@ def run_pipeline(dry: bool = False, force: bool = False, refresh_hosts: bool = F
     attach_existing_data(existing_rows, current_data)
     log.info(f"  Archive has {len(existing_rows)} rows")
 
+    if daily:
+        archived_urls = {canonical_url(row["url"]) for row in existing_rows
+                         if row.get("url", "").startswith("https://retrorocketnetwork.pl/")}
+        if not archived_urls or not archived_urls.issubset(source_urls):
+            raise ValueError("Incomplete RRN coverage; check removed or renamed links")
+
     # Build both stable-record and episode-number lookups. Episode numbers are not unique.
     existing_record_keys = {build_record_key(row) for row in existing_rows}
     existing_ep_numbers = set()
@@ -3674,7 +3693,11 @@ def run_pipeline(dry: bool = False, force: bool = False, refresh_hosts: bool = F
     log.info("Step 3: Checking for new episodes...")
     new_episodes = []
     for item in items:
+        if daily and item["url"] in archived_urls:
+            continue
         ep_num = item["episode_number"]
+        if daily and (not item["title"] or not item["duration"] or not item["date"]):
+            raise ValueError("Missing new RRN metadata")
         candidate = {
             "counter": str(len(existing_rows) + len(new_episodes) + 1),
             "episode": ep_num,
@@ -3692,7 +3715,22 @@ def run_pipeline(dry: bool = False, force: bool = False, refresh_hosts: bool = F
 
     # Step 3b: Check Patreon for afterparty episodes
     log.info("Step 3b: Checking Patreon for afterparty episodes...")
-    patreon_new = merge_patreon_episodes(existing_ep_numbers, new_episodes)
+    additions = []
+    if daily:
+        additions, missing = discovery.discover(sys.modules[__name__], xml_bytes, existing_rows, new_episodes)
+        verified = [dict(entry, episode_number=entry["episode"]) for entry in additions]
+        patreon_new = merge_patreon_episodes(existing_ep_numbers, new_episodes, verified=verified)
+        if len(patreon_new) != len(additions):
+            raise ValueError("Ambiguous Afterparty numbering")
+        if missing:
+            previous = {row["episode"] for row in existing_rows}
+            repeated = [n + ".5" for n in missing if n in previous]
+            log.warning("Pending Afterparty: %s", missing)
+            if repeated and not dry:
+                print("Nadgryzieni: nadal brakuje potwierdzonych danych Afterparty: "
+                      + ", ".join(repeated) + ". Ponowię jutro.")
+    else:
+        patreon_new = merge_patreon_episodes(existing_ep_numbers, new_episodes)
     if patreon_new:
         log.info(f"  Found {len(patreon_new)} Patreon afterparty episode(s):")
         for ep in patreon_new:
@@ -3822,7 +3860,26 @@ def run_pipeline(dry: bool = False, force: bool = False, refresh_hosts: bool = F
             staged_rows, _ = parse_archive(staged_archive)
             if len(staged_rows) != len(all_rows):
                 raise ValueError("Staged archive row count does not match the generated dataset")
+            extra = []
+            if additions:
+                staged_posts = stage_dir / PATREON_MANIFEST_PATH.name
+                payload = json.loads(_read_bytes_secure(PATREON_MANIFEST_PATH, REPO_DIR))
+                posts = payload["posts"]
+                if payload.get("version") != 2 or not posts or len(load_patreon_manifest()) != len(posts):
+                    raise ValueError("Invalid Patreon manifest")
+                for entry in additions:
+                    if any(old["episode"] == entry["episode"] or
+                           old["slug"].split("-")[-1] == entry["slug"].split("-")[-1] for old in posts):
+                        raise ValueError("Conflicting Patreon identity")
+                    posts.append(entry)
+                _atomic_write_text(staged_posts, json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+                                   root=REPO_DIR.parent, mode=0o644)
+                checked = load_patreon_manifest(staged_posts)
+                if len(checked) != len(posts) or checked[-len(additions):] != additions:
+                    raise ValueError("Invalid staged Afterparty data")
+                extra.append((PATREON_MANIFEST_PATH, staged_posts))
             atomic_replace_group([
+                *extra,
                 (ARCHIVE_PATH, staged_archive),
                 (DATA_JSON_PATH, staged_data),
                 (HOST_METADATA_PATH, staged_manifest),
@@ -3921,10 +3978,19 @@ def main() -> int:
     today = datetime.now(timezone.utc).date()
 
     if not acquire_pipeline_lock():
+        if run_kind == "daily":
+            raise RuntimeError("Archive publication lock unavailable")
         return 0
 
     try:
         _recover_publication_journal()
+        if run_kind == "daily" and not dry:
+            state = _read_retry_state(RETRY_STATE_PATH)
+            if state is None and _entry_exists_verified(RETRY_STATE_PATH, root=STATE_DIR):
+                raise RuntimeError("Invalid pending publication state")
+            if state and state["pending"]:
+                _run_main_locked(dry=False, force=False, refresh_hosts=False, run_kind="retry", today=today)
+            run_kind = "primary"
         if run_kind == "retry" and not dry and not retry_is_due(RETRY_STATE_PATH, today):
             log.info("No pending Friday run; skipping conditional retry.")
             return 0
@@ -3940,4 +4006,6 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    main()
+    count = main()
+    if os.environ.get("NADGRYZIENI_RUN_KIND") == "daily" and count and "--dry" not in sys.argv:
+        print(f"Nadgryzieni: dodano do archiwum: {count}. Zsynchronizowano Obsidian i wysłano do Git.")
